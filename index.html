@@ -2,523 +2,435 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khaled Mahmoud Portfolio</title>
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
+<title>Khaled Mahmoud Portfolio</title>
 
-        ::-webkit-scrollbar-track {
-            background: #111827;
-        }
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet"
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 
-        ::-webkit-scrollbar-thumb {
-            background: #4b5563;
-            border-radius: 4px;
-        }
+<script src="https://cdn.tailwindcss.com"></script>
 
-        ::-webkit-scrollbar-thumb:hover {
-            background: #6b7280;
-        }
+<style>
 
-        .progress-bar-inner {
-            width: 0;
-            transition: width 1s ease-in-out;
-        }
+body{
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
 
-        p {
-            text-align: justify;
-        }
-    </style>
+::-webkit-scrollbar{
+width:8px;
+}
+
+::-webkit-scrollbar-track{
+background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+background:#4b5563;
+border-radius:4px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+background:#6b7280;
+}
+
+.progress-bar-inner{
+width:0;
+transition:width 1s ease-in-out;
+}
+
+p{
+text-align:justify;
+}
+
+</style>
 </head>
 
 <body class="bg-gray-900 text-gray-300">
 
-    <!-- Header -->
-    <header class="sticky top-0 z-50 bg-gray-800 shadow-sm">
-        <nav class="container mx-auto px-4 py-4 flex items-center justify-between">
-            <a href="#" class="text-2xl font-bold text-gray-100">Khaled.Dev</a>
-            <div class="hidden md:flex items-center space-x-6">
-                <a href="#about" class="text-gray-400 hover:text-white font-medium">About</a>
-                <a href="#usp" class="text-gray-400 hover:text-white font-medium">USP</a>
-                <a href="#skills" class="text-gray-400 hover:text-white font-medium">Skills</a>
-                <a href="#services" class="text-gray-400 hover:text-white font-medium">Services</a>
-                <a href="#projects" class="text-gray-400 hover:text-white font-medium">Projects</a>
-                <a href="#contact" class="text-gray-400 hover:text-white font-medium">Contact</a>
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-gray-800 shadow-sm">
+
+<nav class="container mx-auto px-4 py-4 flex items-center justify-between">
+
+<a href="#" class="text-2xl font-bold text-gray-100">
+Khaled.Dev
+</a>
+
+<div class="hidden md:flex items-center space-x-6">
+
+<a href="#about" class="text-gray-400 hover:text-white font-medium">About</a>
+
+<a href="#education" class="text-gray-400 hover:text-white font-medium">Education</a>
+
+<a href="#skills" class="text-gray-400 hover:text-white font-medium">Skills</a>
+
+<a href="#services" class="text-gray-400 hover:text-white font-medium">Services</a>
+
+<a href="#projects" class="text-gray-400 hover:text-white font-medium">Projects</a>
+
+<a href="#testimonials" class="text-gray-400 hover:text-white font-medium">Testimonials</a>
+
+<a href="#contact" class="text-gray-400 hover:text-white font-medium">Contact</a>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<main>
+
+
+<!-- HERO -->
+<section class="py-20 lg:py-32 flex items-center justify-center
+bg-gradient-to-br from-gray-900 to-gray-700">
+
+<div class="container mx-auto px-4 text-center">
+
+<h1 class="text-4xl lg:text-6xl font-bold mb-4 text-white">
+
+Hi, I'm <span class="text-gray-200">Khaled Mahmoud</span>
+
+</h1>
+
+<p class="text-lg lg:text-2xl text-gray-400 max-w-2xl mx-auto mb-8">
+
+Aspiring Data Scientist & AI Enthusiast creating data-driven solutions and intelligent models.
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="py-16 lg:py-24">
+  <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center space-y-8 md:space-x-12">
+
+    <!-- Image -->
+    <div class="w-full md:w-1/3 flex justify-center">
+      <img src="khaled-photo.jpg"
+           class="rounded-full shadow-lg max-w-xs">
+    </div>
+
+    <!-- Text -->
+    <div class="w-full md:w-2/3">
+
+      <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">
+        About Me
+      </h2>
+
+      <p class="text-gray-400 mb-4 leading-relaxed">
+        I am a motivated Computer Science student with a strong passion for Data Science and Artificial Intelligence. 
+        I enjoy transforming raw data into meaningful insights that support better decision-making.
+      </p>
+
+      <p class="text-gray-400 mb-4 leading-relaxed">
+        I have hands-on experience working with Python and its data analysis libraries such as Pandas, NumPy, and Matplotlib. 
+        I am also familiar with machine learning concepts and enjoy building models to solve real-world problems.
+      </p>
+
+      <p class="text-gray-400 leading-relaxed">
+        I am constantly learning and improving my technical skills, and I am always eager to take on new challenges 
+        that help me grow both technically and professionally.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education" class="py-16 lg:py-24 bg-gray-800">
+
+<div class="container mx-auto px-4">
+
+<h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 text-white">
+
+Education
+
+</h2>
+
+<div class="max-w-3xl mx-auto">
+
+<div class="bg-gray-700 p-6 rounded-xl shadow-lg">
+
+<h3 class="text-xl font-bold text-white">
+
+Bachelor of Computer Science
+
+</h3>
+
+<p class="text-gray-400">
+
+Information Systems Department  
+Faculty of Computers and Information  
+Luxor University
+
+</p>
+
+<p class="text-gray-500 text-sm">
+
+2022 - Present | 4th Year Student
+
+</p>
+
+<p class="text-gray-300 mt-3">
+
+Currently studying Information Systems with focus on
+Data Analysis, Databases, Programming, and Artificial Intelligence.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="py-16 lg:py-24 bg-gray-900"> <!-- غمقنا الخلفية شويه -->
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 text-white">Skills</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+            <!-- Technical Skills -->
+            <div>
+                <h3 class="text-2xl font-bold mb-6 text-white text-center md:text-left">Technical Skills</h3>
+                <ul class="list-disc list-inside text-gray-300 space-y-2">
+                    <li>Python</li>
+                    <li>Data Analysis</li>
+                    <li>Pandas</li>
+                    <li>NumPy</li>
+                    <li>SQL / Databases</li>
+                    <li>Scikit-Learn</li>
+                    <li>Matplotlib / Seaborn</li>
+                    <li>Deep Learning</li>
+                    <li>Data Cleaning & Feature Engineering</li>
+                </ul>
             </div>
-            <button class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-gray-500" onclick="toggleMenu()">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24"
-                    stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
-                </svg>
-            </button>
-        </nav>
-        <div id="mobile-menu" class="hidden md:hidden absolute top-16 w-full bg-gray-800 shadow-lg pb-4">
-            <a href="#about" class="block py-2 px-4 text-gray-400 hover:bg-gray-700" onclick="toggleMenu()">About</a>
-            <a href="#usp" class="block py-2 px-4 text-gray-400 hover:bg-gray-700" onclick="toggleMenu()">USP</a>
-            <a href="#skills" class="block py-2 px-4 text-gray-400 hover:bg-gray-700" onclick="toggleMenu()">Skills</a>
-            <a href="#services" class="block py-2 px-4 text-gray-400 hover:bg-gray-700" onclick="toggleMenu()">Services</a>
-            <a href="#projects" class="block py-2 px-4 text-gray-400 hover:bg-gray-700" onclick="toggleMenu()">Projects</a>
-            <a href="#contact" class="block py-2 px-4 text-gray-400 hover:bg-gray-700" onclick="toggleMenu()">Contact</a>
-        </div>
-    </header>
 
-    <main>
-        <!-- Hero -->
-        <section id="hero"
-            class="py-20 lg:py-32 flex items-center justify-center bg-gradient-to-br from-gray-900 to-gray-700">
-            <div class="container mx-auto px-4 text-center">
-                <h1 class="text-4xl lg:text-6xl font-bold mb-4 text-white">Hi, I'm <span
-                        class="text-gray-200">Khaled Mahmoud</span></h1>
-                <p class="text-lg lg:text-2xl text-gray-400 max-w-2xl mx-auto mb-8">
-                    Aspiring Data Scientist & AI Enthusiast creating data-driven solutions and intelligent models.
-                </p>
-                <a href="#projects"
-                    class="inline-block bg-gray-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-gray-700 transition duration-300 transform hover:scale-105">
-                    View My Work
-                </a>
+            <!-- Soft Skills -->
+            <div>
+                <h3 class="text-2xl font-bold mb-6 text-white text-center md:text-left">Soft Skills</h3>
+                <ul class="list-disc list-inside text-gray-300 space-y-2">
+                    <li>Critical Thinking</li>
+                    <li>Communication</li>
+                    <li>Team Player</li>
+                    <li>Leadership</li>
+                    <li>Problem Solving</li>
+                    <li>Adaptability</li>
+                    <li>Creativity</li>
+                    <li>Time Management</li>
+                </ul>
             </div>
-        </section>
-
-        <!-- About Me Section -->
-        <section id="about" class="py-16 lg:py-24">
-            <div
-                class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-12">
-                <div class="w-full md:w-1/3 flex justify-center">
-                    <img src="khaled-photo.jpg" alt="Khaled Mahmoud"
-                        class="rounded-full shadow-lg max-w-xs w-full h-auto">
-                </div>
-                <div class="w-full md:w-2/3">
-                    <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">About Me</h2>
-                    <p class="text-gray-400 leading-relaxed mb-4">
-                        Motivated Computer Science student passionate about <strong>Data Science & AI</strong>. Skilled
-                        in <strong>Python, Data Analysis, Machine Learning</strong>, and data visualization using
-                        <strong>Pandas, NumPy, Matplotlib, and Seaborn</strong>. Experienced in building predictive
-                        models, analyzing datasets, and delivering actionable insights. Adept at handling end-to-end
-                        data projects, from data cleaning and preprocessing to model deployment. Committed to continuous
-                        learning, clean code, and impactful solutions.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- USP -->
-        <section id="usp" class="py-16 lg:py-24 bg-gradient-to-r from-gray-900 to-gray-800">
-            <div class="container mx-auto px-4 text-center">
-                <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">What Makes Me Unique?</h2>
-                <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-8">
-                    I combine strong technical expertise in Data Science & AI with a passion for problem-solving and continuous learning. My projects are focused on real-world impact and intelligent solutions.
-                </p>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="py-16 lg:py-24 bg-gray-800">
-            <div class="container mx-auto px-4">
-                <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 text-white">Skills</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-
-                    <!-- Technical Skills -->
-                    <div>
-                        <h3 class="text-2xl font-bold mb-6 text-white text-center md:text-left">Technical Skills</h3>
-                        <div class="space-y-6">
-
-                            <!-- Data Science Skills -->
-                            <div>
-                                <h4 class="text-xl font-semibold mb-2 text-white">Data Science & AI</h4>
-                                <div class="space-y-4">
-
-                                    <!-- Python -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Python</span>
-                                            <span id="python_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="python_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Data Analysis -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Data Analysis</span>
-                                            <span id="data_analysis_percent"
-                                                class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="data_analysis_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Pandas -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Pandas</span>
-                                            <span id="pandas_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="pandas_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- NumPy -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">NumPy</span>
-                                            <span id="numpy_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="numpy_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- SQL -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">SQL / Databases</span>
-                                            <span id="sql_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="sql_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Scikit-Learn -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Scikit-Learn</span>
-                                            <span id="scikit_learn_percent"
-                                                class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="scikit_learn_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Matplotlib / Seaborn -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Matplotlib / Seaborn</span>
-                                            <span id="matplotlib_seaborn_percent"
-                                                class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="matplotlib_seaborn_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Deep Learning -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Deep Learning</span>
-                                            <span id="deep_learning_percent"
-                                                class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="deep_learning_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Data Cleaning & Feature Eng. -->
-                                    <div>
-                                        <div class="flex justify-between items-center mb-1">
-                                            <span class="text-gray-400">Data Cleaning & Feature Eng.</span>
-                                            <span id="data_cleaning_percent"
-                                                class="text-sm font-semibold text-gray-400">0%</span>
-                                        </div>
-                                        <div class="w-full bg-gray-700 rounded-full h-2.5 overflow-hidden">
-                                            <div id="data_cleaning_bar"
-                                                class="progress-bar-inner bg-gray-400 h-full rounded-full"></div>
-                                        </div>
-                                    </div>
-
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <!-- Soft Skills -->
-                    <div class="md:col-span-2 lg:col-span-1">
-                        <h3 class="text-2xl font-bold mb-6 text-white text-center md:text-left">Soft Skills</h3>
-                        <div class="space-y-6">
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Critical Thinking</span>
-                                    <span id="critical_thinking_percent"
-                                        class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="critical_thinking_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Communication</span>
-                                    <span id="communication_percent"
-                                        class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="communication_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Team Player</span>
-                                    <span id="team_player_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="team_player_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Leadership</span>
-                                    <span id="leadership_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="leadership_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <!-- Additional Soft Skills -->
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Problem Solving</span>
-                                    <span id="problem_solving_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="problem_solving_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Adaptability</span>
-                                    <span id="adaptability_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="adaptability_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Creativity</span>
-                                    <span id="creativity_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="creativity_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                            <div>
-                                <div class="flex justify-between mb-1">
-                                    <span class="text-lg font-semibold text-white">Time Management</span>
-                                    <span id="time_management_percent" class="text-sm font-semibold text-gray-400">0%</span>
-                                </div>
-                                <div class="w-full bg-gray-700 rounded-full h-4">
-                                    <div id="time_management_bar"
-                                        class="progress-bar-inner bg-gray-400 h-4 rounded-full"></div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- JS Animation for Skills -->
-        <script>
-            const skills = {
-                // Technical Skills
-                "python": 90,
-                "csharp": 85,
-                "data_analysis": 88,
-                "pandas": 90,
-                "numpy": 85,
-                "sql": 80,
-                "scikit_learn": 80,
-                "matplotlib_seaborn": 75,
-                "deep_learning": 70,
-                "data_cleaning": 85,
-                // Soft Skills
-                "critical_thinking": 85,
-                "communication": 80,
-                "team_player": 90,
-                "leadership": 75,
-                "problem_solving": 88,
-                "adaptability": 80,
-                "creativity": 85,
-                "time_management": 90
-            };
-
-            for (const [skill, percent] of Object.entries(skills)) {
-                const bar = document.getElementById(skill + "_bar");
-                const text = document.getElementById(skill + "_percent");
-                if (bar && text) {
-                    setTimeout(() => {
-                        bar.style.width = percent + "%";
-                        text.innerText = percent + "%";
-                    }, 500);
-                }
-            }
-
-            function toggleMenu() {
-                const menu = document.getElementById("mobile-menu");
-                menu.classList.toggle("hidden");
-            }
-        </script>
-
-</body>
-
-</html>
-
-        <!-- Projects -->
-  <section id="projects" class="py-16 lg:py-24">
-            <div class="container mx-auto px-4">
-                <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 text-white">My Projects</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Project Card 1 -->
-                    <div
-                        class="bg-gray-700 rounded-lg shadow-lg overflow-hidden transition duration-300 transform hover:scale-105 hover:shadow-xl">
-                        <img src="Project 1.jpg" alt="Project 1"
-                            class="w-full h-48 object-cover cursor-pointer project-img">
-                        <div class="p-6">
-                            <h3 class="text-xl font-bold mb-2 text-white">Hotel Booking</h3>
-                            <p class="text-gray-400 mb-4">Luxotel is a web-based hotel platform designed to enhance the
-                                hospitality experience through technology. It provides a user-friendly interface for
-                                guests to discover rooms, manage bookings, and enjoy smart services. Key features
-                                include 24/7 booking, smart check-in, IoT-enabled room control, and chatbot support for
-                                instant assistance. Built with a modern UI and responsive design, Luxotel aims to
-                                deliver seamless, efficient, and enjoyable hotel stays for both guests and
-                                administrators.</p>
-                        </div>
-                    </div>
-                    <!-- Project Card 2 -->
-                    <div
-                        class="bg-gray-700 rounded-lg shadow-lg overflow-hidden transition duration-300 transform hover:scale-105 hover:shadow-xl">
-                        <img src="Project 2 .jpg" alt="Project 2"
-                            class="w-full h-48 object-cover cursor-pointer project-img">
-                        <div class="p-6">
-                            <h3 class="text-xl font-bold mb-2 text-white">Hotel Management System</h3>
-                            <p class="text-gray-400 mb-4">The Hotel Management System is a comprehensive application
-                                designed to streamline hotel operations by managing rooms, employees, users, and
-                                bookings in one platform. It allows administrators to efficiently allocate and monitor
-                                room availability, handle customer reservations, and oversee employee records. The
-                                system also provides user management features, ensuring secure access and smooth
-                                interaction between staff and customers. By automating daily tasks, it reduces manual
-                                errors, improves service quality, and enhances overall hotel efficiency.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- Services -->
-        <section id="services" class="py-16 lg:py-24 bg-gradient-to-r from-gray-900 to-gray-800">
-            <div class="container mx-auto px-4 text-center">
-                <h2 class="text-3xl lg:text-4xl font-bold mb-12 text-white">My Services</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 hover:scale-105 transform transition duration-300">
-                        <h3 class="text-xl font-semibold text-white mb-2">Data Analysis</h3>
-                        <p class="text-gray-400">Turning raw data into actionable insights using Python, SQL, and visualization tools.</p>
-                    </div>
-                    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 hover:scale-105 transform transition duration-300">
-                        <h3 class="text-xl font-semibold text-white mb-2">Machine Learning</h3>
-                        <p class="text-gray-400">Building predictive models and AI solutions to solve complex business problems.</p>
-                    </div>
-                    <div class="bg-gray-800 rounded-2xl shadow-lg p-8 hover:scale-105 transform transition duration-300">
-                        <h3 class="text-xl font-semibold text-white mb-2">Portfolio Projects</h3>
-                        <p class="text-gray-400">Showcasing real-world projects that demonstrate my skills in data science and AI.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-<!-- Contact Section -->
-<!-- Contact Section -->
-<section id="contact" class="py-16 lg:py-24 bg-gray-900">
-    <div class="container mx-auto px-4 text-center">
-        <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">Get in Touch</h2>
-        <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-8">
-            I'm always open to new opportunities and collaborations. Feel free to reach out to me!
-        </p>
-        <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-6">
-            
-            <!-- Email -->
-            <a href="mailto:gfdda7652@gmail.com" 
-               class="flex items-center space-x-2 text-gray-400 hover:text-white transition duration-300">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12H8m8 0V8m0 4v4M8 12v-4m0 4v4" />
-                </svg>
-                <span>Email</span>
-            </a>
-
-            <!-- LinkedIn -->
-            <a href="https://www.linkedin.com/in/khaled-mahmoud-rashed" target="_blank"
-               class="flex items-center space-x-2 text-gray-400 hover:text-white transition duration-300">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-9h3v9zm-1.5-10.3c-.97 0-1.75-.78-1.75-1.75s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.75-1.75 1.75zm13.5 10.3h-3v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2v4.5h-3v-9h3v1.3c.6-.9 1.7-1.3 2.7-1.3 2.2 0 4 1.8 4 4v5z"/>
-                </svg>
-                <span>LinkedIn</span>
-            </a>
-
-            <!-- GitHub -->
-            <a href="https://github.com/khaled-soltan1" target="_blank"
-               class="flex items-center space-x-2 text-gray-400 hover:text-white transition duration-300">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12 0c-6.63 0-12 5.37-12 12 0 5.3 3.438 9.8 8.207 11.387.6.113.793-.262.793-.583 0-.287-.01-1.047-.015-2.055-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.304.762-1.604-2.665-.303-5.467-1.333-5.467-5.932 0-1.31.468-2.382 1.236-3.222-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.403c1.018.005 2.043.137 3.003.403 2.289-1.552 3.295-1.23 3.295-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.912 1.235 3.222 0 4.61-2.807 5.625-5.48 5.922.43.372.813 1.103.813 2.222 0 1.604-.015 2.896-.015 3.287 0 .322.192.699.798.58 4.765-1.588 8.203-6.087 8.203-11.384 0-6.63-5.373-12-12-12z"/>
-                </svg>
-                <span>GitHub</span>
-            </a>
 
         </div>
     </div>
 </section>
-    </main>
+<!-- Services Section -->
+<section id="services" class="py-16 lg:py-24 bg-gray-800">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 text-white">Services</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
-    <footer class="bg-gray-950 text-gray-500 py-6 text-center">
-        &copy; 2026 Khaled Mahmoud. All Rights Reserved.
-    </footer>
+      <!-- Data Visualization -->
+      <div class="bg-gray-700 p-6 rounded-lg shadow-lg cursor-pointer service-card transition transform hover:scale-105">
+        <h3 class="text-xl font-bold mb-2 text-white">Data Visualization</h3>
+        <p class="text-gray-400 service-desc hidden">
+          Creating interactive and insightful charts, dashboards, and graphs to represent data clearly using tools like Excel, Python, or Power BI.
+        </p>
+      </div>
 
-    <script>
-        function toggleMenu() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
-        }
-    </script>
+      <!-- Machine Learning -->
+      <div class="bg-gray-700 p-6 rounded-lg shadow-lg cursor-pointer service-card transition transform hover:scale-105">
+        <h3 class="text-xl font-bold mb-2 text-white">Machine Learning</h3>
+        <p class="text-gray-400 service-desc hidden">
+          Developing predictive models and algorithms to extract insights from data, including regression, classification, and clustering.
+        </p>
+      </div>
+
+      <!-- Data Analysis -->
+      <div class="bg-gray-700 p-6 rounded-lg shadow-lg cursor-pointer service-card transition transform hover:scale-105">
+        <h3 class="text-xl font-bold mb-2 text-white">Data Analysis</h3>
+        <p class="text-gray-400 service-desc hidden">
+          Cleaning, processing, and analyzing data to identify trends, patterns, and actionable insights for decision making.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+document.querySelectorAll('.service-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const desc = card.querySelector('.service-desc');
+    desc.classList.toggle('hidden'); // يظهر أو يخفي الوصف عند الضغط
+  });
+});
+</script>
+
+
+<!-- Projects -->
+
+<!-- Projects -->
+<section id="projects" class="py-16 lg:py-24">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12 text-white">My Projects</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Project Card 1 -->
+            <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden transition duration-300 transform hover:scale-105 hover:shadow-xl">
+                <img src="Project 1.jpg" alt="Project 1" class="w-full h-48 object-cover cursor-pointer project-img">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2 text-white">Hotel Booking</h3>
+                    <p class="text-gray-400 mb-4">
+                        Luxotel is a web-based hotel platform designed to enhance the hospitality experience through technology. It provides a user-friendly interface for guests to discover rooms, manage bookings, and enjoy smart services. Key features include 24/7 booking, smart check-in, IoT-enabled room control, and chatbot support for instant assistance. Built with a modern UI and responsive design, Luxotel aims to deliver seamless, efficient, and enjoyable hotel stays for both guests and administrators.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden transition duration-300 transform hover:scale-105 hover:shadow-xl">
+                <img src="Project 2 .jpg" alt="Project 2" class="w-full h-48 object-cover cursor-pointer project-img">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2 text-white">Hotel Management System</h3>
+                    <p class="text-gray-400 mb-4">
+                        The Hotel Management System is a comprehensive application designed to streamline hotel operations by managing rooms, employees, users, and bookings in one platform. It allows administrators to efficiently allocate and monitor room availability, handle customer reservations, and oversee employee records. The system also provides user management features, ensuring secure access and smooth interaction between staff and customers.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden transition duration-300 transform hover:scale-105 hover:shadow-xl">
+                <img src="Project 3.jpg" alt="SEO Data Analysis Dashboard" class="w-full h-48 object-cover cursor-pointer project-img">
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2 text-white">SEO Data Analysis Dashboard</h3>
+                    <p class="text-gray-400 mb-4">
+                        This project analyzes website SEO data extracted using Screaming Frog and visualized through an Excel dashboard. The analysis highlights technical SEO issues such as indexability status, HTTP status codes, server errors, and page performance to improve website visibility and search engine optimization.
+                    </p>
+                    <p class="text-gray-500 text-sm">Tools: Excel, Data Cleaning, Data Visualization</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section id="testimonials" class="py-16 lg:py-24 bg-gray-800">
+
+<div class="container mx-auto px-4 text-center">
+
+<h2 class="text-3xl lg:text-4xl font-bold mb-12 text-white">
+
+Testimonials
+
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-gray-700 p-6 rounded-xl">
+
+<p class="text-gray-300">
+
+"Khaled shows strong analytical thinking and passion for data science."
+
+</p>
+
+<h4 class="text-white mt-4 font-semibold">
+
+Instructor Feedback
+
+</h4>
+
+</div>
+
+<div class="bg-gray-700 p-6 rounded-xl">
+
+<p class="text-gray-300">
+
+"Hardworking student with strong skills in Python and data analysis."
+
+</p>
+
+<h4 class="text-white mt-4 font-semibold">
+
+Academic Project Team
+
+</h4>
+
+</div>
+
+<div class="bg-gray-700 p-6 rounded-xl">
+
+<p class="text-gray-300">
+
+"Always eager to learn and improve technical skills."
+
+</p>
+
+<h4 class="text-white mt-4 font-semibold">
+
+Peer Review
+
+</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="py-16 lg:py-24 bg-gray-900">
+  <div class="container mx-auto px-4 text-center">
+    
+    <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">
+      Get in Touch
+    </h2>
+
+    <!-- Email Button -->
+    <a href="mailto:gfdda7652@gmail.com"
+       class="inline-block px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition duration-300 shadow-md">
+      Email Me
+    </a>
+
+    <!-- Social Icons -->
+    <div class="mt-8 flex justify-center gap-8 text-gray-400 text-2xl">
+
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/khaled-mahmoud-rashed/" target="_blank"
+         class="hover:text-blue-500 transition duration-300">
+        <i class="fab fa-linkedin"></i>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/khaled-soltan1" target="_blank"
+         class="hover:text-white transition duration-300">
+        <i class="fab fa-github"></i>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
 </body>
 </html>
